@@ -73,91 +73,91 @@ The global Cloud Database & DBaaS market (dominated by relational OLTP workloads
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[TiDB](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Open-source, MySQL-compatible distributed SQL database separating stateless SQL compute from TiKV transactional storage for elastic OLTP scaling.
 
-- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
+- **[SurrealDB](https://github.com/surrealdb/surrealdb)** [![GitHub_Stars](https://img.shields.io/github/stars/surrealdb/surrealdb?style=social&color=white)](https://github.com/surrealdb/surrealdb/stargazers)  
   Open-source multi-model cloud database supporting ACID transactions across relational, document, and graph data models with real-time queries.
 
-- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Cloud-native, open-source distributed SQL database built for survivable, multi-region OLTP workloads with PostgreSQL compatibility and Raft consensus.
 
-- **[SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB)** [![GitHub stars](https://img.shields.io/github/stars/clockworklabs/SpacetimeDB?style=social&color=white)](https://github.com/clockworklabs/SpacetimeDB/stargazers)  
+- **[SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB)** [![GitHub_Stars](https://img.shields.io/github/stars/clockworklabs/SpacetimeDB?style=social&color=white)](https://github.com/clockworklabs/SpacetimeDB/stargazers)  
   Open-source relational database and server runtime combining in-memory speed with write-ahead-log durability for ultra-low-latency transactional state.
 
-- **[Dolt](https://github.com/dolthub/dolt)** [![GitHub stars](https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white)](https://github.com/dolthub/dolt/stargazers)  
+- **[Dolt](https://github.com/dolthub/dolt)** [![GitHub_Stars](https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white)](https://github.com/dolthub/dolt/stargazers)  
   Open-source, Git-versioned SQL database (MySQL-compatible) enabling branching, merging, diffing, and full ACID transactions.
 
-- **[Neon](https://github.com/neondatabase/neon)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+- **[Neon](https://github.com/neondatabase/neon)** [![GitHub_Stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
   Open-source serverless PostgreSQL architecture separating compute and storage with copy-on-write branching, scale-to-zero, and instant point-in-time recovery.
 
-- **[PostgreSQL](https://github.com/postgres/postgres)** [![GitHub stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[PostgreSQL](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   The world's most advanced open-source relational database, renowned for rock-solid ACID compliance, MVCC concurrency, extensibility, and rich transactional features.
 
-- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated database clustering system for horizontal sharding of MySQL/MariaDB, powering massive cloud-native OLTP deployments at scale.
 
-- **[Apache ShardingSphere](https://github.com/apache/shardingsphere)** [![GitHub stars](https://img.shields.io/github/stars/apache/shardingsphere?style=social&color=white)](https://github.com/apache/shardingsphere/stargazers)  
+- **[Apache ShardingSphere](https://github.com/apache/shardingsphere)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/shardingsphere?style=social&color=white)](https://github.com/apache/shardingsphere/stargazers)  
   Open-source distributed database ecosystem transforming any database into a distributed SQL system with sharding, read/write splitting, and distributed transactions.
 
-- **[rqlite](https://github.com/rqlite/rqlite)** [![GitHub stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
+- **[rqlite](https://github.com/rqlite/rqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/rqlite/rqlite?style=social&color=white)](https://github.com/rqlite/rqlite/stargazers)  
   Lightweight, open-source distributed relational database built on SQLite and Raft consensus for fault-tolerant, zero-dependency transactional clusters.
 
-- **[libSQL](https://github.com/tursodatabase/libsql)** [![GitHub stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
+- **[libSQL](https://github.com/tursodatabase/libsql)** [![GitHub_Stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
   Open-source, open-contribution fork of SQLite designed for edge and cloud-native OLTP workloads with embedded replicas and HTTP/WebSocket transport.
 
-- **[TiKV](https://github.com/tikv/tikv)** [![GitHub stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
+- **[TiKV](https://github.com/tikv/tikv)** [![GitHub_Stars](https://img.shields.io/github/stars/tikv/tikv?style=social&color=white)](https://github.com/tikv/tikv/stargazers)  
   CNCF graduated distributed transactional key-value database written in Rust providing multi-Raft replication and ACID transactions for cloud-native systems.
 
-- **[FoundationDB](https://github.com/apple/foundationdb)** [![GitHub stars](https://img.shields.io/github/stars/apple/foundationdb?style=social&color=white)](https://github.com/apple/foundationdb/stargazers)  
+- **[FoundationDB](https://github.com/apple/foundationdb)** [![GitHub_Stars](https://img.shields.io/github/stars/apple/foundationdb?style=social&color=white)](https://github.com/apple/foundationdb/stargazers)  
   Open-source, distributed, multi-key ACID transactional key-value store designed for extreme reliability and strict serializability at cloud scale.
 
-- **[Citus](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   Open-source PostgreSQL extension that transforms Postgres into a distributed database via horizontal sharding, distributed transactions, and parallel query execution.
 
-- **[MySQL Server](https://github.com/mysql/mysql-server)** [![GitHub stars](https://img.shields.io/github/stars/mysql/mysql-server?style=social&color=white)](https://github.com/mysql/mysql-server/stargazers)  
+- **[MySQL Server](https://github.com/mysql/mysql-server)** [![GitHub_Stars](https://img.shields.io/github/stars/mysql/mysql-server?style=social&color=white)](https://github.com/mysql/mysql-server/stargazers)  
   The world's most popular open-source relational database, featuring InnoDB ACID transactions, row-level locking, and replication for high-volume OLTP.
 
-- **[FerretDB](https://github.com/FerretDB/FerretDB)** [![GitHub stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
+- **[FerretDB](https://github.com/FerretDB/FerretDB)** [![GitHub_Stars](https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white)](https://github.com/FerretDB/FerretDB/stargazers)  
   Open-source MongoDB-compatible document database proxy backed by transactional PostgreSQL.
 
-- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   Open-source, high-performance distributed SQL database reusing the PostgreSQL query layer atop a Raft-replicated, RocksDB-based transactional storage engine.
 
-- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF Kubernetes operator managing the full lifecycle of highly available PostgreSQL OLTP clusters with automated failover, backups, and rolling updates.
 
-- **[Patroni](https://github.com/patroni/patroni)** [![GitHub stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
+- **[Patroni](https://github.com/patroni/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
   Industry-standard open-source template for high-availability PostgreSQL clusters using distributed consensus stores (etcd, Consul, Kubernetes) for automatic failover.
 
-- **[MariaDB Server (with Galera Cluster)](https://github.com/MariaDB/server)** [![GitHub stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
+- **[MariaDB Server (with Galera Cluster)](https://github.com/MariaDB/server)** [![GitHub_Stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
   Open-source relational database offering synchronous multi-master replication (Galera), pluggable transactional engines, and enterprise SQL compatibility.
 
-- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub_Stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
   High-performance, protocol-aware open-source SQL proxy for MySQL/MariaDB offering connection pooling, read/write splitting, and transparent failover.
 
-- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
   Lightweight, high-performance connection pooler for PostgreSQL essential for handling tens of thousands of concurrent cloud OLTP connections.
 
-- **[dqlite](https://github.com/canonical/dqlite)** [![GitHub stars](https://img.shields.io/github/stars/canonical/dqlite?style=social&color=white)](https://github.com/canonical/dqlite/stargazers)  
+- **[dqlite](https://github.com/canonical/dqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/canonical/dqlite?style=social&color=white)](https://github.com/canonical/dqlite/stargazers)  
   Fast, embedded, persistent SQLite engine with Raft consensus developed by Canonical for high-availability edge and cloud-native microservices.
 
-- **[OrioleDB](https://github.com/orioledb/orioledb)** [![GitHub stars](https://img.shields.io/github/stars/orioledb/orioledb?style=social&color=white)](https://github.com/orioledb/orioledb/stargazers)  
+- **[OrioleDB](https://github.com/orioledb/orioledb)** [![GitHub_Stars](https://img.shields.io/github/stars/orioledb/orioledb?style=social&color=white)](https://github.com/orioledb/orioledb/stargazers)  
   Modern open-source storage engine extension for PostgreSQL eliminating transaction ID wraparound and bloat while optimizing for cloud object storage and SSDs.
 
-- **[PgCat](https://github.com/postgresml/pgcat)** [![GitHub stars](https://img.shields.io/github/stars/postgresml/pgcat?style=social&color=white)](https://github.com/postgresml/pgcat/stargazers)  
+- **[PgCat](https://github.com/postgresml/pgcat)** [![GitHub_Stars](https://img.shields.io/github/stars/postgresml/pgcat?style=social&color=white)](https://github.com/postgresml/pgcat/stargazers)  
   Next-generation Rust-based PostgreSQL pooler and proxy supporting sharding, load balancing, and failover.
 
-- **[Odyssey](https://github.com/yandex/odyssey)** [![GitHub stars](https://img.shields.io/github/stars/yandex/odyssey?style=social&color=white)](https://github.com/yandex/odyssey/stargazers)  
+- **[Odyssey](https://github.com/yandex/odyssey)** [![GitHub_Stars](https://img.shields.io/github/stars/yandex/odyssey?style=social&color=white)](https://github.com/yandex/odyssey/stargazers)  
   Scalable, multi-threaded PostgreSQL connection pooler and request router built for high-throughput OLTP.
 
-- **[KubeBlocks](https://github.com/apecloud/kubeblocks)** [![GitHub stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
+- **[KubeBlocks](https://github.com/apecloud/kubeblocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
   Open-source Kubernetes database operator managing PostgreSQL, MySQL, Redis, and distributed OLTP clusters uniformly.
 
-- **[StackGres](https://github.com/ongres/stackgres)** [![GitHub stars](https://img.shields.io/github/stars/ongres/stackgres?style=social&color=white)](https://github.com/ongres/stackgres/stargazers)  
+- **[StackGres](https://github.com/ongres/stackgres)** [![GitHub_Stars](https://img.shields.io/github/stars/ongres/stackgres?style=social&color=white)](https://github.com/ongres/stackgres/stargazers)  
   Full-stack PostgreSQL distribution on Kubernetes integrating Patroni, Envoy, PgBouncer, and automated backups.
 
-- **[Percona XtraDB Cluster](https://github.com/percona/percona-xtradb-cluster)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-xtradb-cluster?style=social&color=white)](https://github.com/percona/percona-xtradb-cluster/stargazers)  
+- **[Percona XtraDB Cluster](https://github.com/percona/percona-xtradb-cluster)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-xtradb-cluster?style=social&color=white)](https://github.com/percona/percona-xtradb-cluster/stargazers)  
   Open-source, high-availability clustering solution for MySQL based on Percona Server and Galera with virtually synchronous transactional replication.
 
 **Frameworks for building custom systems**: Combine **PostgreSQL + Citus** or **CockroachDB / YugabyteDB** (distributed ACID SQL), **CloudNativePG** (Kubernetes lifecycle & HA), **PgBouncer / PgCat** (connection pooling), and **Prometheus + Grafana** (OLTP latency & lock monitoring) for a complete open-source Transactional Cloud Database platform.
@@ -191,3 +191,12 @@ You can also support my work by buying me a coffee via my **[GitHub Sponsors Das
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - Transactional OLTP databases store critical financial, operational, and customer PII records; deployments must comply with GDPR, PCI-DSS, HIPAA, SOC 2, and regional data residency laws.
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Transactional-Cloud-Database-OLTP&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Transactional-Cloud-Database-OLTP_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Transactional-Cloud-Database-OLTP_growth.svg">
+  </picture>
+</a>
